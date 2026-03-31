@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+server/.env
+web/.env
+npm-debug.log*
+.codex/
+.npm-cache/
